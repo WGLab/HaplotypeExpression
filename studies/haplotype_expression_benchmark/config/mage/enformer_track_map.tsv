@@ -1,0 +1,2 @@
+tissue	model	track_ids	track_description	assay	strand	replicate_aggregation	match
+MAGE_LCL	enformer	5110	CAGE:B lymphoblastoid cell line: GM12878 ENCODE, biol_	FANTOM5 CAGE	unstranded	single track	LCL reference cell line

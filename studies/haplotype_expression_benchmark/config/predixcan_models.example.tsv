@@ -1,0 +1,14 @@
+tissue	db_path
+Adipose-Subcutaneous	/path/to/predictdb/en_Adipose_Subcutaneous.db
+Brain-AnteriorcingulatecortexBA24	/path/to/predictdb/en_Brain_Anterior_cingulate_cortex_BA24.db
+Brain-Caudatebasalganglia	/path/to/predictdb/en_Brain_Caudate_basal_ganglia.db
+Brain-CerebellarHemisphere	/path/to/predictdb/en_Brain_Cerebellar_Hemisphere.db
+Brain-FrontalCortexBA9	/path/to/predictdb/en_Brain_Frontal_Cortex_BA9.db
+Brain-Putamenbasalganglia	/path/to/predictdb/en_Brain_Putamen_basal_ganglia.db
+Breast-MammaryTissue	/path/to/predictdb/en_Breast_Mammary_Tissue.db
+Heart-AtrialAppendage	/path/to/predictdb/en_Heart_Atrial_Appendage.db
+Heart-LeftVentricle	/path/to/predictdb/en_Heart_Left_Ventricle.db
+Liver	/path/to/predictdb/en_Liver.db
+Lung	/path/to/predictdb/en_Lung.db
+Muscle-Skeletal	/path/to/predictdb/en_Muscle_Skeletal.db
+Pancreas	/path/to/predictdb/en_Pancreas.db

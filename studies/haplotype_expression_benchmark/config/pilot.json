@@ -1,0 +1,13 @@
+{
+  "decay_bp": 24000.0,
+  "min_phi": 0.9,
+  "min_anchors": 2,
+  "min_phasable_reads": 20.0,
+  "min_phasable_fraction": 0.0,
+  "min_anchor_depth": 1.0,
+  "min_anchor_confidence": 0.0,
+  "allelic_pseudocount": 0.5,
+  "la_coordinate_base": 0,
+  "genome_build": "GRCh38",
+  "count_mode": "minor_alpha"
+}

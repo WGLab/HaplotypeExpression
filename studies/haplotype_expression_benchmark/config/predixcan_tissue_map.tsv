@@ -1,0 +1,14 @@
+tissue	predictdb_tissue	match
+Adipose-Subcutaneous	Adipose_Subcutaneous	exact
+Brain-AnteriorcingulatecortexBA24	Brain_Anterior_cingulate_cortex_BA24	exact
+Brain-Caudatebasalganglia	Brain_Caudate_basal_ganglia	exact
+Brain-CerebellarHemisphere	Brain_Cerebellar_Hemisphere	exact
+Brain-FrontalCortexBA9	Brain_Frontal_Cortex_BA9	exact
+Brain-Putamenbasalganglia	Brain_Putamen_basal_ganglia	exact
+Breast-MammaryTissue	Breast_Mammary_Tissue	exact
+Heart-AtrialAppendage	Heart_Atrial_Appendage	exact
+Heart-LeftVentricle	Heart_Left_Ventricle	exact
+Liver	Liver	exact
+Lung	Lung	exact
+Muscle-Skeletal	Muscle_Skeletal	exact
+Pancreas	Pancreas	exact

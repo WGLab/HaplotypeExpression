@@ -1,0 +1,14 @@
+tissue	model	track_ids	track_description	assay	strand	replicate_aggregation	match
+Liver	borzoi	7563,7564,7565	RNA:liver	GTEx RNA-seq	unstranded	mean	exact
+Lung	borzoi	7566,7567,7568	RNA:lung	GTEx RNA-seq	unstranded	mean	exact
+Muscle-Skeletal	borzoi	7569,7570,7571	RNA:muscle	GTEx RNA-seq	unstranded	mean	exact
+Breast-MammaryTissue	borzoi	7542,7543,7544	RNA:breast	GTEx RNA-seq	unstranded	mean	exact
+Pancreas	borzoi	7577,7578,7579	RNA:pancreas	GTEx RNA-seq	unstranded	mean	exact
+Heart-AtrialAppendage	borzoi	7557,7558,7559	RNA:heart	GTEx RNA-seq	unstranded	mean	proxy
+Heart-LeftVentricle	borzoi	7557,7558,7559	RNA:heart	GTEx RNA-seq	unstranded	mean	proxy
+Adipose-Subcutaneous	borzoi	7522,7523,7524	RNA:adipose_tissue	GTEx RNA-seq	unstranded	mean	proxy
+Brain-CerebellarHemisphere	borzoi	7539,7540,7541	RNA:brain	GTEx RNA-seq	unstranded	mean	proxy
+Brain-FrontalCortexBA9	borzoi	7539,7540,7541	RNA:brain	GTEx RNA-seq	unstranded	mean	proxy
+Brain-Putamenbasalganglia	borzoi	7539,7540,7541	RNA:brain	GTEx RNA-seq	unstranded	mean	proxy
+Brain-Caudatebasalganglia	borzoi	7539,7540,7541	RNA:brain	GTEx RNA-seq	unstranded	mean	proxy
+Brain-AnteriorcingulatecortexBA24	borzoi	7539,7540,7541	RNA:brain	GTEx RNA-seq	unstranded	mean	proxy

@@ -1,0 +1,2 @@
+tissue	model	track_ids	track_description	assay	strand	replicate_aggregation	match	data_source
+MAGE_LCL	alphagenome	573	GM12878	ENCODE polyA plus RNA-seq	unstranded	single track	LCL reference cell line	encode

@@ -1,0 +1,9 @@
+{
+  "count_mode": "cluster_counts",
+  "summary_columns": {
+    "gene": "gene_id",
+    "total": "n_total",
+    "cluster_a": "n_clusA",
+    "cluster_b": "n_clusB"
+  }
+}

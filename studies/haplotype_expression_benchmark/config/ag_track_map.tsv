@@ -1,0 +1,14 @@
+tissue	model	track_ids	track_description	assay	strand	replicate_aggregation	match
+Liver	alphagenome	600	Liver	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Pancreas	alphagenome	601	Pancreas	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Brain-Caudatebasalganglia	alphagenome	616	Brain_Caudate_basal_ganglia	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Brain-Putamenbasalganglia	alphagenome	617	Brain_Putamen_basal_ganglia	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Adipose-Subcutaneous	alphagenome	632	Adipose_Subcutaneous	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Brain-CerebellarHemisphere	alphagenome	634	Brain_Cerebellar_Hemisphere	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Heart-LeftVentricle	alphagenome	650	Heart_Left_Ventricle	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Heart-AtrialAppendage	alphagenome	651	Heart_Atrial_Appendage	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Breast-MammaryTissue	alphagenome	654	Breast_Mammary_Tissue	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Lung	alphagenome	655	Lung	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Brain-FrontalCortexBA9	alphagenome	656	Brain_Frontal_Cortex_BA9	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Brain-AnteriorcingulatecortexBA24	alphagenome	657	Brain_Anterior_cingulate_cortex_BA24	GTEx polyA plus RNA-seq	unstranded	single track	exact
+Muscle-Skeletal	alphagenome	659	Muscle_Skeletal	GTEx polyA plus RNA-seq	unstranded	single track	exact

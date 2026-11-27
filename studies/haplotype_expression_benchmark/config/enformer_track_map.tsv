@@ -1,0 +1,14 @@
+tissue	model	track_ids	track_description	assay	strand	replicate_aggregation	match
+Liver	enformer	4686	CAGE:liver, adult, pool1	FANTOM5 CAGE	unstranded	single track	exact
+Lung	enformer	4687	CAGE:lung, adult, pool1	FANTOM5 CAGE	unstranded	single track	exact
+Muscle-Skeletal	enformer	4691	CAGE:skeletal muscle, adult, pool1	FANTOM5 CAGE	unstranded	single track	exact
+Breast-MammaryTissue	enformer	4976	CAGE:breast, adult,	FANTOM5 CAGE	unstranded	single track	exact
+Pancreas	enformer	4946	CAGE:pancreas, adult,	FANTOM5 CAGE	unstranded	single track	exact
+Brain-CerebellarHemisphere	enformer	4979	CAGE:cerebellum, adult, pool1	FANTOM5 CAGE	unstranded	single track	exact
+Brain-Putamenbasalganglia	enformer	5107	CAGE:putamen, adult,	FANTOM5 CAGE	unstranded	single track	exact
+Brain-Caudatebasalganglia	enformer	5104	CAGE:caudate nucleus, adult,	FANTOM5 CAGE	unstranded	single track	exact
+Brain-FrontalCortexBA9	enformer	4708	CAGE:frontal lobe, adult, pool1	FANTOM5 CAGE	unstranded	single track	proxy
+Brain-AnteriorcingulatecortexBA24	enformer	4680	CAGE:brain, adult, pool1	FANTOM5 CAGE	unstranded	single track	proxy
+Heart-AtrialAppendage	enformer	4684	CAGE:heart, adult, pool1	FANTOM5 CAGE	unstranded	single track	proxy
+Heart-LeftVentricle	enformer	4684	CAGE:heart, adult, pool1	FANTOM5 CAGE	unstranded	single track	proxy
+Adipose-Subcutaneous	enformer	4678	CAGE:adipose tissue, adult, pool1	FANTOM5 CAGE	unstranded	single track	proxy
