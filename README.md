@@ -45,3 +45,7 @@ The final long-read measurements use phased DNA genotypes and RNA base evidence.
 ## Provenance
 
 [SOURCE_MANIFEST.tsv](SOURCE_MANIFEST.tsv) records each copied source file and its original SHA256. Publication changes replace local executable/resource paths with PATH, CLI arguments or environment variables. Statistical computations, seeds and cohort checks are retained. The original project and manuscript are maintained separately.
+
+## Reference
+
+Xu Z, He C, Zhang Y, Hua R, Wang K. [Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models](https://www.biorxiv.org/content/10.64898/2026.11.27.769793v1). bioRxiv 2026.11.27.769793; doi: https://doi.org/10.64898/2026.11.27.769793
